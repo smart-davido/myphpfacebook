@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      @keyframes we {
+        from {
+          transform: scale(0, 0);
+        }
+        to {
+          transform: scale(1, 1);
+        }
+      }
+      @keyframes any {
+        0% {
+          background-color: aqua;
+          top: 0;
+          left: 0;
+        }
+        27% {
+          background-color: red;
+          top: 0px;
+          left: 400px;
+          transform: rotate(2344deg);
+        }
+        67% {
+          background-color: red;
+          top: 400px;
+          left: 400px;
+          transform: rotatex(2344deg);
+        }
+        87% {
+          background-color: red;
+          top: 400px;
+          left: 0px;
+          transform: rotatey(2344deg);
+        }
+        100% {
+          background-color: red;
+          top: 0px;
+          left: 0px;
+        }
+      }
+
+      h1 {
+        animation-name: we;
+        animation-duration: 1s;
+      }
+      div {
+        width: 100px;
+        background-color: fuchsia;
+        height: 70px;
+        /* transition-property: width, height, transform;
+        transition-duration: 5s; */
+        /* margin: 200px; */
+        /* animation-name: any;
+        animation-duration: 4s; */
+        position: absolute;
+        /* animation-delay: 2s; */
+        /* animation-iteration-count: infinite;
+        animation-direction:reverse; */
+        /* animation-play-state: paused; */
+        /* transition-delay: 2s; */
+      }
+      img {
+        animation-name: any;
+        animation-duration: 4s;
+        position: absolute;
+        animation-iteration-count: infinite;
+        animation-direction: alternate-reverse;
+      }
+      div:hover {
+        /* width: 100%;
+        height: 600px; */
+        /* transform: translate(60px, 100px); */
+        /* transform: scale(2, 3); */
+        /* transform: rotate(5369deg); */
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <h1>transition</h1>
+    </div>
+    <img src="avatar.jpg" alt="" />
+  </body>
+</html>
